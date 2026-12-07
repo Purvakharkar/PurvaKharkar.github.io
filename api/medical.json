@@ -1,0 +1,237 @@
+
+[
+  {
+    "id": 1,
+    "category": "Manual Bed",
+    "title": "Fowler Hospital Bed",
+    "heading": "Manual Fowler Hospital Bed",
+    "description": "Fowler hospital bed available for rent for patient care and comfortable positioning.",
+    "price": null,
+    "thumbnail": "https://placehold.co/400x300?text=Fowler+Bed",
+    "images": [
+      "https://placehold.co/400x300?text=Fowler+Bed",
+      "https://placehold.co/400x300?text=Fowler+Bed+Side"
+    ]
+  },
+  {
+    "id": 2,
+    "category": "Manual Bed",
+    "title": "Semi-Fowler Hospital Bed",
+    "heading": "Manual Semi-Fowler Hospital Bed",
+    "description": "Semi-Fowler hospital bed available for rent for comfortable patient positioning.",
+    "price": null,
+    "thumbnail": "https://placehold.co/400x300?text=Semi+Fowler+Bed",
+    "images": [
+      "https://placehold.co/400x300?text=Semi+Fowler+Bed",
+      "https://placehold.co/400x300?text=Semi+Fowler+Bed+Side"
+    ]
+  },
+  {
+    "id": 3,
+    "category": "Electric Bed",
+    "title": "Three Function Electric Bed",
+    "heading": "Three Function Electric Hospital Bed",
+    "description": "Electric hospital bed with three adjustable functions available for rent.",
+    "price": null,
+    "thumbnail": "https://placehold.co/400x300?text=Three+Function+Bed",
+    "images": [
+      "https://placehold.co/400x300?text=Three+Function+Bed",
+      "https://placehold.co/400x300?text=Electric+Bed+Side"
+    ]
+  },
+  {
+    "id": 4,
+    "category": "Electric Bed",
+    "title": "Five Function Electric Bed",
+    "heading": "Five Function Electric Hospital Bed",
+    "description": "Five function electric hospital bed available for rent with adjustable positioning.",
+    "price": null,
+    "thumbnail": "https://placehold.co/400x300?text=Five+Function+Bed",
+    "images": [
+      "https://placehold.co/400x300?text=Five+Function+Bed",
+      "https://placehold.co/400x300?text=Electric+Hospital+Bed"
+    ]
+  },
+  {
+    "id": 5,
+    "category": "Other Medical Equipment",
+    "title": "BiPAP Machine",
+    "heading": "BiPAP Respiratory Support Machine",
+    "description": "BiPAP machine available for rent for prescribed respiratory support.",
+    "price": null,
+    "thumbnail": "https://placehold.co/400x300?text=BiPAP+Machine",
+    "images": [
+      "https://placehold.co/400x300?text=BiPAP+Machine",
+      "https://placehold.co/400x300?text=BiPAP+Machine+Side"
+    ]
+  },
+  {
+    "id": 6,
+    "category": "Other Medical Equipment",
+    "title": "CPAP Machine",
+    "heading": "CPAP Therapy Machine",
+    "description": "CPAP machine available for rent for prescribed sleep therapy.",
+    "price": null,
+    "thumbnail": "https://placehold.co/400x300?text=CPAP+Machine",
+    "images": [
+      "https://placehold.co/400x300?text=CPAP+Machine",
+      "https://placehold.co/400x300?text=CPAP+Mask"
+    ]
+  },
+  {
+    "id": 7,
+    "category": "Other Medical Equipment",
+    "title": "Ventilator Machine",
+    "heading": "Medical Ventilator Machine",
+    "description": "Medical ventilator machine available for rent for professionally supervised respiratory care.",
+    "price": null,
+    "thumbnail": "https://placehold.co/400x300?text=Ventilator",
+    "images": [
+      "https://placehold.co/400x300?text=Ventilator",
+      "https://placehold.co/400x300?text=Ventilator+Display"
+    ]
+  },
+  {
+    "id": 8,
+    "category": "Other Medical Equipment",
+    "title": "Oxygen Concentrator - 5 Litre",
+    "heading": "5 Litre Oxygen Concentrator",
+    "description": "5 litre oxygen concentrator available for rent for prescribed oxygen support.",
+    "price": null,
+    "thumbnail": "https://placehold.co/400x300?text=5L+Oxygen+Concentrator",
+    "images": [
+      "https://placehold.co/400x300?text=5L+Concentrator",
+      "https://placehold.co/400x300?text=5L+Concentrator+Side"
+    ]
+  },
+  {
+    "id": 9,
+    "category": "Other Medical Equipment",
+    "title": "Oxygen Concentrator - 10 Litre",
+    "heading": "10 Litre Oxygen Concentrator",
+    "description": "10 litre oxygen concentrator available for rent for prescribed oxygen support.",
+    "price": null,
+    "thumbnail": "https://placehold.co/400x300?text=10L+Oxygen+Concentrator",
+    "images": [
+      "https://placehold.co/400x300?text=10L+Concentrator",
+      "https://placehold.co/400x300?text=10L+Concentrator+Side"
+    ]
+  },
+  {
+    "id": 10,
+    "category": "Other Medical Equipment",
+    "title": "Portable Battery-Operated Oxygen Concentrator",
+    "heading": "Portable Battery-Operated Oxygen Concentrator",
+    "description": "Portable battery-operated oxygen concentrator available for rent.",
+    "price": null,
+    "thumbnail": "https://placehold.co/400x300?text=Portable+Oxygen",
+    "images": [
+      "https://placehold.co/400x300?text=Portable+Oxygen",
+      "https://placehold.co/400x300?text=Battery+Oxygen+Concentrator"
+    ]
+  },
+  {
+    "id": 11,
+    "category": "Other Medical Equipment",
+    "title": "DVT Pump",
+    "heading": "Deep Vein Thrombosis Pump",
+    "description": "DVT pump available for rent for prescribed compression therapy.",
+    "price": null,
+    "thumbnail": "https://placehold.co/400x300?text=DVT+Pump",
+    "images": [
+      "https://placehold.co/400x300?text=DVT+Pump",
+      "https://placehold.co/400x300?text=DVT+Pump+Accessories"
+    ]
+  },
+  {
+    "id": 12,
+    "category": "Other Medical Equipment",
+    "title": "Suction Machine - Single Jar",
+    "heading": "Single Jar Medical Suction Machine",
+    "description": "Single jar suction machine available for rent for medical use.",
+    "price": null,
+    "thumbnail": "https://placehold.co/400x300?text=Single+Jar+Suction",
+    "images": [
+      "https://placehold.co/400x300?text=Single+Jar+Suction",
+      "https://placehold.co/400x300?text=Single+Jar+Machine+Side"
+    ]
+  },
+  {
+    "id": 13,
+    "category": "Other Medical Equipment",
+    "title": "Suction Machine - Double Jar",
+    "heading": "Double Jar Medical Suction Machine",
+    "description": "Double jar suction machine available for rent for medical use.",
+    "price": null,
+    "thumbnail": "https://placehold.co/400x300?text=Double+Jar+Suction",
+    "images": [
+      "https://placehold.co/400x300?text=Double+Jar+Suction",
+      "https://placehold.co/400x300?text=Double+Jar+Machine+Side"
+    ]
+  },
+  {
+    "id": 14,
+    "category": "Other Medical Equipment",
+    "title": "Normal Wheelchair",
+    "heading": "Manual Normal Wheelchair",
+    "description": "Normal manual wheelchair available for rent for patient mobility.",
+    "price": null,
+    "thumbnail": "https://placehold.co/400x300?text=Normal+Wheelchair",
+    "images": [
+      "https://placehold.co/400x300?text=Normal+Wheelchair",
+      "https://placehold.co/400x300?text=Wheelchair+Side"
+    ]
+  },
+  {
+    "id": 15,
+    "category": "Other Medical Equipment",
+    "title": "Electric Wheelchair",
+    "heading": "Motorized Electric Wheelchair",
+    "description": "Electric wheelchair available for rent for assisted patient mobility.",
+    "price": null,
+    "thumbnail": "https://placehold.co/400x300?text=Electric+Wheelchair",
+    "images": [
+      "https://placehold.co/400x300?text=Electric+Wheelchair",
+      "https://placehold.co/400x300?text=Electric+Wheelchair+Side"
+    ]
+  },
+  {
+    "id": 16,
+    "category": "Other Medical Equipment",
+    "title": "5 Para Monitor",
+    "heading": "5 Parameter Patient Monitor",
+    "description": "Five parameter patient monitor available for rent for patient monitoring.",
+    "price": null,
+    "thumbnail": "https://placehold.co/400x300?text=5+Para+Monitor",
+    "images": [
+      "https://placehold.co/400x300?text=5+Para+Monitor",
+      "https://placehold.co/400x300?text=Patient+Monitor+Display"
+    ]
+  },
+  {
+    "id": 17,
+    "category": "Other Medical Equipment",
+    "title": "Height Adjustable Commode Chair",
+    "heading": "Height Adjustable Commode Chair",
+    "description": "Height adjustable commode chair available for rent for patient convenience.",
+    "price": null,
+    "thumbnail": "https://placehold.co/400x300?text=Commode+Chair",
+    "images": [
+      "https://placehold.co/400x300?text=Commode+Chair",
+      "https://placehold.co/400x300?text=Adjustable+Commode"
+    ]
+  },
+  {
+    "id": 18,
+    "category": "Other Medical Equipment",
+    "title": "Electric Automatic Backrest",
+    "heading": "Electric Automatic Bed Backrest",
+    "description": "Electric automatic backrest available for rent for adjustable patient positioning.",
+    "price": null,
+    "thumbnail": "https://placehold.co/400x300?text=Electric+Backrest",
+    "images": [
+      "https://placehold.co/400x300?text=Electric+Backrest",
+      "https://placehold.co/400x300?text=Automatic+Backrest+Side"
+    ]
+  }
+]
