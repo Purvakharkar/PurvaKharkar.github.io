@@ -2,236 +2,362 @@
 [
   {
     "id": 1,
-    "category": "Manual Bed",
+    "category": "Hospital Beds",
     "title": "Fowler Hospital Bed",
-    "heading": "Manual Fowler Hospital Bed",
-    "description": "Fowler hospital bed available for rent for patient care and comfortable positioning.",
-    "price": null,
+    "heading": "Fowler Hospital Bed",
+    "description": "Hospital bed with adjustable backrest for comfortable patient positioning.",
+    "price": "Price on Request",
+    "buyPrice": "Price on Request",
+    "rentPrice": "Price on Request",
     "thumbnail": "https://placehold.co/400x300?text=Fowler+Bed",
-    "images": [
-      "https://placehold.co/400x300?text=Fowler+Bed",
-      "https://placehold.co/400x300?text=Fowler+Bed+Side"
-    ]
+    "images": ["https://placehold.co/800x600?text=Fowler+Bed"]
   },
   {
     "id": 2,
-    "category": "Manual Bed",
+    "category": "Hospital Beds",
     "title": "Semi-Fowler Hospital Bed",
-    "heading": "Manual Semi-Fowler Hospital Bed",
-    "description": "Semi-Fowler hospital bed available for rent for comfortable patient positioning.",
-    "price": null,
+    "heading": "Semi-Fowler Hospital Bed",
+    "description": "Hospital bed with a manually adjustable backrest for patient comfort.",
+    "price": "Price on Request",
+    "buyPrice": "Price on Request",
+    "rentPrice": "Price on Request",
     "thumbnail": "https://placehold.co/400x300?text=Semi+Fowler+Bed",
-    "images": [
-      "https://placehold.co/400x300?text=Semi+Fowler+Bed",
-      "https://placehold.co/400x300?text=Semi+Fowler+Bed+Side"
-    ]
+    "images": ["https://placehold.co/800x600?text=Semi+Fowler+Bed"]
   },
   {
     "id": 3,
-    "category": "Electric Bed",
+    "category": "Hospital Beds",
     "title": "Three Function Electric Bed",
     "heading": "Three Function Electric Hospital Bed",
-    "description": "Electric hospital bed with three adjustable functions available for rent.",
-    "price": null,
+    "description": "Electric hospital bed with three adjustable functions for patient care.",
+    "price": "Price on Request",
+    "buyPrice": "Price on Request",
+    "rentPrice": "Price on Request",
     "thumbnail": "https://placehold.co/400x300?text=Three+Function+Bed",
-    "images": [
-      "https://placehold.co/400x300?text=Three+Function+Bed",
-      "https://placehold.co/400x300?text=Electric+Bed+Side"
-    ]
+    "images": ["https://placehold.co/800x600?text=Three+Function+Bed"]
   },
   {
     "id": 4,
-    "category": "Electric Bed",
+    "category": "Hospital Beds",
     "title": "Five Function Electric Bed",
     "heading": "Five Function Electric Hospital Bed",
-    "description": "Five function electric hospital bed available for rent with adjustable positioning.",
-    "price": null,
+    "description": "Electric hospital bed with five adjustable functions for patient positioning and care.",
+    "price": "Price on Request",
+    "buyPrice": "Price on Request",
+    "rentPrice": "Price on Request",
     "thumbnail": "https://placehold.co/400x300?text=Five+Function+Bed",
-    "images": [
-      "https://placehold.co/400x300?text=Five+Function+Bed",
-      "https://placehold.co/400x300?text=Electric+Hospital+Bed"
-    ]
+    "images": ["https://placehold.co/800x600?text=Five+Function+Bed"]
   },
   {
     "id": 5,
-    "category": "Other Medical Equipment",
+    "category": "Respiratory Equipment",
     "title": "BiPAP Machine",
-    "heading": "BiPAP Respiratory Support Machine",
-    "description": "BiPAP machine available for rent for prescribed respiratory support.",
-    "price": null,
+    "heading": "BiPAP Machine",
+    "description": "Non-invasive breathing support equipment. Availability and specifications on enquiry.",
+    "price": "Price on Request",
+    "buyPrice": "Price on Request",
+    "rentPrice": "Price on Request",
     "thumbnail": "https://placehold.co/400x300?text=BiPAP+Machine",
-    "images": [
-      "https://placehold.co/400x300?text=BiPAP+Machine",
-      "https://placehold.co/400x300?text=BiPAP+Machine+Side"
-    ]
+    "images": ["https://placehold.co/800x600?text=BiPAP+Machine"]
   },
   {
     "id": 6,
-    "category": "Other Medical Equipment",
+    "category": "Respiratory Equipment",
     "title": "CPAP Machine",
-    "heading": "CPAP Therapy Machine",
-    "description": "CPAP machine available for rent for prescribed sleep therapy.",
-    "price": null,
+    "heading": "CPAP Machine",
+    "description": "Continuous positive airway pressure equipment. Contact us for details.",
+    "price": "Price on Request",
+    "buyPrice": "Price on Request",
+    "rentPrice": "Price on Request",
     "thumbnail": "https://placehold.co/400x300?text=CPAP+Machine",
-    "images": [
-      "https://placehold.co/400x300?text=CPAP+Machine",
-      "https://placehold.co/400x300?text=CPAP+Mask"
-    ]
+    "images": ["https://placehold.co/800x600?text=CPAP+Machine"]
   },
   {
     "id": 7,
-    "category": "Other Medical Equipment",
+    "category": "Respiratory Equipment",
     "title": "Ventilator Machine",
-    "heading": "Medical Ventilator Machine",
-    "description": "Medical ventilator machine available for rent for professionally supervised respiratory care.",
-    "price": null,
+    "heading": "Ventilator Machine",
+    "description": "Medical ventilator equipment. Contact us for specifications and availability.",
+    "price": "Price on Request",
+    "buyPrice": "Price on Request",
+    "rentPrice": "Price on Request",
     "thumbnail": "https://placehold.co/400x300?text=Ventilator",
-    "images": [
-      "https://placehold.co/400x300?text=Ventilator",
-      "https://placehold.co/400x300?text=Ventilator+Display"
-    ]
+    "images": ["https://placehold.co/800x600?text=Ventilator"]
   },
   {
     "id": 8,
-    "category": "Other Medical Equipment",
-    "title": "Oxygen Concentrator - 5 Litre",
+    "category": "Oxygen Equipment",
+    "title": "Oxygen Concentrator – 5 Litre",
     "heading": "5 Litre Oxygen Concentrator",
-    "description": "5 litre oxygen concentrator available for rent for prescribed oxygen support.",
-    "price": null,
+    "description": "Oxygen concentrator with a 5-litre capacity. Confirm specifications with our team.",
+    "price": "Price on Request",
+    "buyPrice": "Price on Request",
+    "rentPrice": "Price on Request",
     "thumbnail": "https://placehold.co/400x300?text=5L+Oxygen+Concentrator",
-    "images": [
-      "https://placehold.co/400x300?text=5L+Concentrator",
-      "https://placehold.co/400x300?text=5L+Concentrator+Side"
-    ]
+    "images": ["https://placehold.co/800x600?text=5L+Oxygen+Concentrator"]
   },
   {
     "id": 9,
-    "category": "Other Medical Equipment",
-    "title": "Oxygen Concentrator - 10 Litre",
+    "category": "Oxygen Equipment",
+    "title": "Oxygen Concentrator – 10 Litre",
     "heading": "10 Litre Oxygen Concentrator",
-    "description": "10 litre oxygen concentrator available for rent for prescribed oxygen support.",
-    "price": null,
+    "description": "Oxygen concentrator with a 10-litre capacity. Contact us for details.",
+    "price": "Price on Request",
+    "buyPrice": "Price on Request",
+    "rentPrice": "Price on Request",
     "thumbnail": "https://placehold.co/400x300?text=10L+Oxygen+Concentrator",
-    "images": [
-      "https://placehold.co/400x300?text=10L+Concentrator",
-      "https://placehold.co/400x300?text=10L+Concentrator+Side"
-    ]
+    "images": ["https://placehold.co/800x600?text=10L+Oxygen+Concentrator"]
   },
   {
     "id": 10,
-    "category": "Other Medical Equipment",
+    "category": "Oxygen Equipment",
     "title": "Portable Battery-Operated Oxygen Concentrator",
-    "heading": "Portable Battery-Operated Oxygen Concentrator",
-    "description": "Portable battery-operated oxygen concentrator available for rent.",
-    "price": null,
+    "heading": "Portable Oxygen Concentrator",
+    "description": "Portable oxygen concentrator with battery operation. Ask us about available models.",
+    "price": "Price on Request",
+    "buyPrice": "Price on Request",
+    "rentPrice": "Price on Request",
     "thumbnail": "https://placehold.co/400x300?text=Portable+Oxygen",
-    "images": [
-      "https://placehold.co/400x300?text=Portable+Oxygen",
-      "https://placehold.co/400x300?text=Battery+Oxygen+Concentrator"
-    ]
+    "images": ["https://placehold.co/800x600?text=Portable+Oxygen"]
   },
   {
     "id": 11,
-    "category": "Other Medical Equipment",
+    "category": "Patient Care Equipment",
     "title": "DVT Pump",
-    "heading": "Deep Vein Thrombosis Pump",
-    "description": "DVT pump available for rent for prescribed compression therapy.",
-    "price": null,
+    "heading": "DVT Pump",
+    "description": "Intermittent pneumatic compression equipment for patient care. Ask for specifications.",
+    "price": "Price on Request",
+    "buyPrice": "Price on Request",
+    "rentPrice": "Price on Request",
     "thumbnail": "https://placehold.co/400x300?text=DVT+Pump",
-    "images": [
-      "https://placehold.co/400x300?text=DVT+Pump",
-      "https://placehold.co/400x300?text=DVT+Pump+Accessories"
-    ]
+    "images": ["https://placehold.co/800x600?text=DVT+Pump"]
   },
   {
     "id": 12,
-    "category": "Other Medical Equipment",
-    "title": "Suction Machine - Single Jar",
-    "heading": "Single Jar Medical Suction Machine",
-    "description": "Single jar suction machine available for rent for medical use.",
-    "price": null,
+    "category": "Suction Equipment",
+    "title": "Suction Machine – Single Jar",
+    "heading": "Single Jar Suction Machine",
+    "description": "Medical suction machine with a single collection jar. Contact us for details.",
+    "price": "Price on Request",
+    "buyPrice": "Price on Request",
+    "rentPrice": "Price on Request",
     "thumbnail": "https://placehold.co/400x300?text=Single+Jar+Suction",
-    "images": [
-      "https://placehold.co/400x300?text=Single+Jar+Suction",
-      "https://placehold.co/400x300?text=Single+Jar+Machine+Side"
-    ]
+    "images": ["https://placehold.co/800x600?text=Single+Jar+Suction"]
   },
   {
     "id": 13,
-    "category": "Other Medical Equipment",
-    "title": "Suction Machine - Double Jar",
-    "heading": "Double Jar Medical Suction Machine",
-    "description": "Double jar suction machine available for rent for medical use.",
-    "price": null,
+    "category": "Suction Equipment",
+    "title": "Suction Machine – Double Jar",
+    "heading": "Double Jar Suction Machine",
+    "description": "Medical suction machine with two collection jars. Contact us for details.",
+    "price": "Price on Request",
+    "buyPrice": "Price on Request",
+    "rentPrice": "Price on Request",
     "thumbnail": "https://placehold.co/400x300?text=Double+Jar+Suction",
-    "images": [
-      "https://placehold.co/400x300?text=Double+Jar+Suction",
-      "https://placehold.co/400x300?text=Double+Jar+Machine+Side"
-    ]
+    "images": ["https://placehold.co/800x600?text=Double+Jar+Suction"]
   },
   {
     "id": 14,
-    "category": "Other Medical Equipment",
+    "category": "Mobility Equipment",
     "title": "Normal Wheelchair",
-    "heading": "Manual Normal Wheelchair",
-    "description": "Normal manual wheelchair available for rent for patient mobility.",
-    "price": null,
-    "thumbnail": "https://placehold.co/400x300?text=Normal+Wheelchair",
-    "images": [
-      "https://placehold.co/400x300?text=Normal+Wheelchair",
-      "https://placehold.co/400x300?text=Wheelchair+Side"
-    ]
+    "heading": "Manual Wheelchair",
+    "description": "Manual wheelchair designed to support everyday patient mobility.",
+    "price": "Price on Request",
+    "buyPrice": "Price on Request",
+    "rentPrice": "Price on Request",
+    "thumbnail": "https://placehold.co/400x300?text=Wheelchair",
+    "images": ["https://placehold.co/800x600?text=Wheelchair"]
   },
   {
     "id": 15,
-    "category": "Other Medical Equipment",
+    "category": "Mobility Equipment",
     "title": "Electric Wheelchair",
-    "heading": "Motorized Electric Wheelchair",
-    "description": "Electric wheelchair available for rent for assisted patient mobility.",
-    "price": null,
+    "heading": "Electric Wheelchair",
+    "description": "Powered wheelchair for assisted mobility. Contact us for model details.",
+    "price": "Price on Request",
+    "buyPrice": "Price on Request",
+    "rentPrice": "Price on Request",
     "thumbnail": "https://placehold.co/400x300?text=Electric+Wheelchair",
-    "images": [
-      "https://placehold.co/400x300?text=Electric+Wheelchair",
-      "https://placehold.co/400x300?text=Electric+Wheelchair+Side"
-    ]
+    "images": ["https://placehold.co/800x600?text=Electric+Wheelchair"]
   },
   {
     "id": 16,
-    "category": "Other Medical Equipment",
+    "category": "Monitoring Equipment",
     "title": "5 Para Monitor",
     "heading": "5 Parameter Patient Monitor",
-    "description": "Five parameter patient monitor available for rent for patient monitoring.",
-    "price": null,
+    "description": "Patient monitoring equipment. Confirm available parameters and model details with us.",
+    "price": "Price on Request",
+    "buyPrice": "Price on Request",
+    "rentPrice": "Price on Request",
     "thumbnail": "https://placehold.co/400x300?text=5+Para+Monitor",
-    "images": [
-      "https://placehold.co/400x300?text=5+Para+Monitor",
-      "https://placehold.co/400x300?text=Patient+Monitor+Display"
-    ]
+    "images": ["https://placehold.co/800x600?text=5+Para+Monitor"]
   },
   {
     "id": 17,
-    "category": "Other Medical Equipment",
+    "category": "Patient Care Equipment",
     "title": "Height Adjustable Commode Chair",
     "heading": "Height Adjustable Commode Chair",
-    "description": "Height adjustable commode chair available for rent for patient convenience.",
-    "price": null,
+    "description": "Height-adjustable commode chair for patient convenience and daily care.",
+    "price": "Price on Request",
+    "buyPrice": "Price on Request",
+    "rentPrice": "Price on Request",
     "thumbnail": "https://placehold.co/400x300?text=Commode+Chair",
-    "images": [
-      "https://placehold.co/400x300?text=Commode+Chair",
-      "https://placehold.co/400x300?text=Adjustable+Commode"
-    ]
+    "images": ["https://placehold.co/800x600?text=Commode+Chair"]
   },
   {
     "id": 18,
-    "category": "Other Medical Equipment",
+    "category": "Patient Care Equipment",
     "title": "Electric Automatic Backrest",
-    "heading": "Electric Automatic Bed Backrest",
-    "description": "Electric automatic backrest available for rent for adjustable patient positioning.",
-    "price": null,
+    "heading": "Electric Automatic Backrest",
+    "description": "Electric adjustable backrest support for patient comfort in bed.",
+    "price": "Price on Request",
+    "buyPrice": "Price on Request",
+    "rentPrice": "Price on Request",
     "thumbnail": "https://placehold.co/400x300?text=Electric+Backrest",
-    "images": [
-      "https://placehold.co/400x300?text=Electric+Backrest",
-      "https://placehold.co/400x300?text=Automatic+Backrest+Side"
-    ]
+    "images": ["https://placehold.co/800x600?text=Electric+Backrest"]
+  },
+  {
+    "id": 19,
+    "category": "Surgical Products",
+    "title": "Cotton Bandage",
+    "heading": "Medical Cotton Bandage",
+    "description": "Cotton bandage for general dressing and wound-care use. Ask about available sizes and pack options.",
+    "price": "Price on Request",
+    "buyPrice": "Price on Request",
+    "rentPrice": null,
+    "thumbnail": "https://placehold.co/400x300?text=Cotton+Bandage",
+    "images": ["https://placehold.co/800x600?text=Cotton+Bandage"]
+  },
+  {
+    "id": 20,
+    "category": "Surgical Products",
+    "title": "Crepe Bandage",
+    "heading": "Medical Crepe Bandage",
+    "description": "Elastic crepe bandage for support and compression. Ask about available sizes.",
+    "price": "Price on Request",
+    "buyPrice": "Price on Request",
+    "rentPrice": null,
+    "thumbnail": "https://placehold.co/400x300?text=Crepe+Bandage",
+    "images": ["https://placehold.co/800x600?text=Crepe+Bandage"]
+  },
+  {
+    "id": 21,
+    "category": "Surgical Products",
+    "title": "Surgical Cotton",
+    "heading": "Absorbent Surgical Cotton",
+    "description": "Absorbent cotton for medical dressing and general clinical use. Ask about pack sizes.",
+    "price": "Price on Request",
+    "buyPrice": "Price on Request",
+    "rentPrice": null,
+    "thumbnail": "https://placehold.co/400x300?text=Surgical+Cotton",
+    "images": ["https://placehold.co/800x600?text=Surgical+Cotton"]
+  },
+  {
+    "id": 22,
+    "category": "Surgical Products",
+    "title": "Gauze Roll",
+    "heading": "Medical Gauze Roll",
+    "description": "Gauze roll for dressing and wound-care applications. Ask about available sizes and packaging.",
+    "price": "Price on Request",
+    "buyPrice": "Price on Request",
+    "rentPrice": null,
+    "thumbnail": "https://placehold.co/400x300?text=Gauze+Roll",
+    "images": ["https://placehold.co/800x600?text=Gauze+Roll"]
+  },
+  {
+    "id": 23,
+    "category": "Surgical Products",
+    "title": "Gauze Swabs",
+    "heading": "Medical Gauze Swabs",
+    "description": "Gauze swabs for medical dressing and clinical use. Ask about available sizes and pack options.",
+    "price": "Price on Request",
+    "buyPrice": "Price on Request",
+    "rentPrice": null,
+    "thumbnail": "https://placehold.co/400x300?text=Gauze+Swabs",
+    "images": ["https://placehold.co/800x600?text=Gauze+Swabs"]
+  },
+  {
+    "id": 24,
+    "category": "Surgical Products",
+    "title": "Sterile Gauze Pads",
+    "heading": "Sterile Gauze Pads",
+    "description": "Sterile gauze pads for dressing applications. Confirm sizes and pack details before ordering.",
+    "price": "Price on Request",
+    "buyPrice": "Price on Request",
+    "rentPrice": null,
+    "thumbnail": "https://placehold.co/400x300?text=Sterile+Gauze+Pads",
+    "images": ["https://placehold.co/800x600?text=Sterile+Gauze+Pads"]
+  },
+  {
+    "id": 25,
+    "category": "Surgical Products",
+    "title": "Medical Tape",
+    "heading": "Medical Adhesive Tape",
+    "description": "Medical adhesive tape for securing dressings. Ask about available types and sizes.",
+    "price": "Price on Request",
+    "buyPrice": "Price on Request",
+    "rentPrice": null,
+    "thumbnail": "https://placehold.co/400x300?text=Medical+Tape",
+    "images": ["https://placehold.co/800x600?text=Medical+Tape"]
+  },
+  {
+    "id": 26,
+    "category": "Surgical Products",
+    "title": "Surgical Gloves",
+    "heading": "Surgical Gloves",
+    "description": "Medical gloves. Contact us for available material, sizes and packaging.",
+    "price": "Price on Request",
+    "buyPrice": "Price on Request",
+    "rentPrice": null,
+    "thumbnail": "https://placehold.co/400x300?text=Surgical+Gloves",
+    "images": ["https://placehold.co/800x600?text=Surgical+Gloves"]
+  },
+  {
+    "id": 27,
+    "category": "Surgical Products",
+    "title": "Disposable Face Masks",
+    "heading": "Disposable Medical Face Masks",
+    "description": "Disposable face masks for general medical and clinical use. Ask about pack sizes.",
+    "price": "Price on Request",
+    "buyPrice": "Price on Request",
+    "rentPrice": null,
+    "thumbnail": "https://placehold.co/400x300?text=Face+Masks",
+    "images": ["https://placehold.co/800x600?text=Face+Masks"]
+  },
+  {
+    "id": 28,
+    "category": "Surgical Products",
+    "title": "Disposable Syringes",
+    "heading": "Disposable Medical Syringes",
+    "description": "Disposable medical syringes. Ask about available sizes and packaging.",
+    "price": "Price on Request",
+    "buyPrice": "Price on Request",
+    "rentPrice": null,
+    "thumbnail": "https://placehold.co/400x300?text=Syringes",
+    "images": ["https://placehold.co/800x600?text=Syringes"]
+  },
+  {
+    "id": 29,
+    "category": "Surgical Products",
+    "title": "IV Infusion Set",
+    "heading": "IV Infusion Set",
+    "description": "Infusion set for medical use. Confirm specifications and availability with our team.",
+    "price": "Price on Request",
+    "buyPrice": "Price on Request",
+    "rentPrice": null,
+    "thumbnail": "https://placehold.co/400x300?text=IV+Set",
+    "images": ["https://placehold.co/800x600?text=IV+Set"]
+  },
+  {
+    "id": 30,
+    "category": "Surgical Products",
+    "title": "Disposable Surgical Caps",
+    "heading": "Disposable Surgical Caps",
+    "description": "Disposable caps for clinical and hygiene use. Ask about available pack sizes.",
+    "price": "Price on Request",
+    "buyPrice": "Price on Request",
+    "rentPrice": null,
+    "thumbnail": "https://placehold.co/400x300?text=Surgical+Caps",
+    "images": ["https://placehold.co/800x600?text=Surgical+Caps"]
   }
 ]
